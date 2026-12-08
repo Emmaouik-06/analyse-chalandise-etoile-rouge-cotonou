@@ -1,4 +1,4 @@
-# 🚌 Analyse de chalandise d'un pôle de mobilité : Carrefour Étoile Rouge (Cotonou)
+# 🚌 Simulation d'implantation d'une station de transport : Carrefour Étoile Rouge (Cotonou)
 
 ## 🎯 Contexte et Objectif
 Dans le cadre de l'instruction amont et de la planification des projets de transport urbain de masse (BRT, lignes de bus structurantes) en Afrique de l'Ouest, l'estimation fiable de la demande potentielle autour des futurs arrêts est un enjeu majeur, souvent freiné par l'absence de données de recensement à fine échelle.
